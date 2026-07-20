@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#FFED99</color>
+    <color name="secondary">#F6EFCA</color>
+    <color name="header">#f6efca</color>
+    <color name="accent">#AC66CC</color>
+    <color name="button">#B866D8</color>
+    <color name="heading">#3B14A7</color>
+    <color name="buttonHover">#7E1EAA</color>
+</resources>
